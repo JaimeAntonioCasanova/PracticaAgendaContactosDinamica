@@ -1,0 +1,14 @@
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\bin\Debug\net8.0\AgendaContactos.exe
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\bin\Debug\net8.0\AgendaContactos.deps.json
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\bin\Debug\net8.0\AgendaContactos.runtimeconfig.json
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\bin\Debug\net8.0\AgendaContactos.dll
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\bin\Debug\net8.0\AgendaContactos.pdb
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.AssemblyInfoInputs.cache
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.AssemblyInfo.cs
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.csproj.CoreCompileInputs.cache
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.dll
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\refint\AgendaContactos.dll
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.pdb
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\AgendaContactos.genruntimeconfig.cache
+C:\Users\jjcme\Documents\dev\Recursividad\AgendaContactos\AgendaContactos\obj\Debug\net8.0\ref\AgendaContactos.dll
